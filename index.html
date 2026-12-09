@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>growthvibe · Where AI gets its answers</title>
+<meta name="description" content="A growthvibe research brief showing, industry by industry, that AI assistants recommend brands from what publishers and third-party sites say about them rather than from brands' own websites.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+:root{color-scheme:light}
+html,body{background:#fff;min-height:100%}
+body{font-family:Inter,system-ui,sans-serif;color:#09090b;font-size:13px;line-height:1.45;-webkit-font-smoothing:antialiased;font-feature-settings:"cv11","ss01";position:relative;overflow-x:clip}
+a{color:inherit}
+.glow{position:absolute;top:0;left:0;right:0;height:240px;pointer-events:none;background:linear-gradient(90deg,#ccedda 0%,#f2f4fb 48%,#d9ddfc 100%);opacity:.6;z-index:0}
+.page{max-width:1440px;margin:0 auto;padding:0 0 36px;position:relative;z-index:1}
+.top{display:flex;align-items:center;gap:8px;padding:14px 36px 8px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;font-weight:650;font-size:14.5px;letter-spacing:-.2px;margin-right:10px}
+.brand .beta{font-size:9px;font-weight:650;letter-spacing:.06em;color:#a1a1aa;border:1px solid #e4e4e7;border-radius:4px;padding:1px 5px}
+.upd{display:flex;align-items:center;gap:6px;color:#52525b;font-size:12px;margin-right:auto}
+.upd i{width:7px;height:7px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px #dcfce7}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:5px 10px;font-size:12px;color:#18181b;white-space:nowrap;text-decoration:none}
+.wrap{padding:10px 36px 0}
+h1{font-size:26px;font-weight:700;letter-spacing:-.035em;line-height:1.15;text-wrap:balance}
+.sub{color:#52525b;font-size:13px;margin-top:5px;max-width:720px;line-height:1.45}
+.layout{display:flex;align-items:flex-start;gap:20px;margin-top:18px}
+.col{flex:1;display:flex;flex-direction:column;gap:12px}
+.side{width:340px;flex:none;position:sticky;top:16px;display:flex;flex-direction:column;gap:12px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px 14px}
+.ch{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:4px;flex-wrap:wrap}
+h2{font-size:14px;font-weight:650}
+.tag{font-size:11px;font-weight:600;color:#0f7a58;background:#ecfdf5;border:1px solid #d1fae5;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.cs{color:#52525b;font-size:12px;line-height:1.45;margin:0 0 12px;max-width:760px}
+.note{font-size:11px;color:#71717a;line-height:1.45;margin-top:10px}
+sup a{color:#a1a1aa;text-decoration:none;font-size:10px;margin-left:1px}sup a:hover{color:#0f7a58}
+.seg{display:inline-flex;gap:3px;background:#f1f2f4;border-radius:8px;padding:3px;margin-bottom:10px}
+.seg button{border:0;background:transparent;border-radius:6px;padding:6px 10px;min-height:32px;font:550 12px/1 Inter,system-ui,sans-serif;color:#52525b;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:#09090b;box-shadow:0 1px 2px rgba(9,9,11,.12)}
+.seg button:focus-visible{outline:2px solid #0f7a58;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:1100px){.layout{flex-direction:column}.side{width:100%;position:static}.top,.wrap{padding-left:20px;padding-right:20px}}
+@media (max-width:720px){h1{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="page">
+  <div class="top">
+    <div class="brand"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect width="22" height="22" rx="6" fill="#073f30"/><path d="M6.2 7.4h9.6M6.2 11h9.6M6.2 14.6h9.6" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg><span>growthvibe</span><span class="beta">BETA</span></div>
+    <div class="upd"><i></i> Updated 09/12/26</div>
+    <span class="pill">Research brief</span>
+    <span class="pill">Published studies</span>
+    <span class="pill">UK · English</span>
+  </div>
+  <div class="wrap">
+    <h1>Why AI recommends brands from other people's websites</h1>
+    <p class="sub">When buyers ask LLMs such as ChatGPT, Gemini or Perplexity who to shortlist, the answer is built from articles on news sites, trade publications and blogs. Your own website tells AI what you do. Whether you get recommended depends on what trusted publishers say about you. The research shows the same pattern in every industry studied.</p>
+
+    <div class="layout">
+      <div class="col">
+
+<style>
+.leg{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:11px;color:#52525b;flex-wrap:wrap;gap:6px}
+.leg .key{display:flex;gap:12px;font-size:10.5px;color:#71717a}
+.leg .key b{display:inline-flex;align-items:center;gap:5px;font-weight:550}
+.leg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.scope{padding:10px 12px;background:#fafafa;border:1px solid #f0f0f2;border-radius:10px}
+.hrow{display:grid;grid-template-columns:170px minmax(0,1fr) 52px;gap:10px;align-items:center;padding:5px 0}
+.hl{font-size:11.5px;font-weight:550;color:#3f3f46;line-height:1.25}.hl small{display:block;font-weight:400;color:#a1a1aa;font-size:10.5px}
+.hcells{display:flex;gap:3px}
+.h{flex:1;height:14px;border-radius:3px;background:#ffede5;transition:background .3s ease-out}
+.h.on{background:#7ab085}.h.on.full{background:#15803d}
+.hv{font-size:12px;font-weight:650;font-variant-numeric:tabular-nums;text-align:right;color:#0f7a58}
+@media(max-width:560px){.hrow{grid-template-columns:minmax(0,1fr) 46px}.hrow .hcells{grid-column:1/-1;grid-row:2}}
+</style>
+        <section class="card">
+          <div class="ch"><h2>Across industries: who AI cites when buyers ask for the best</h2><span class="tag">4 industries</span></div>
+          <p class="cs">Share of ChatGPT answers that cited third-party sites rather than the brand's own website. Ask about a brand by name and AI reads its site. Ask for the best option, the question that builds a shortlist, and it reads everyone else's.<sup><a href="#s1">1</a></sup></p>
+          <div class="seg" role="group" aria-label="Question type"><button data-q="best" aria-pressed="true">"Best" questions</button><button data-q="brand" aria-pressed="false">Brand-name questions</button></div>
+          <div class="scope">
+            <div class="leg"><span id="qlab">Recommendation questions, e.g. "best place to buy glasses online"</span><span class="key"><b><i style="background:#15803d"></i>Third-party sites</b><b><i style="background:#ffede5"></i>Brand's own site</b></span></div>
+            <div id="heat"></div>
+          </div>
+          <p class="note">ChatGPT, US, August 2026. Each row is a real brand: Warby Parker, KICKS CREW, ButcherBox and Calendly. The Hoth, September 2026.<sup><a href="#s1">1</a></sup></p>
+        </section>
+
+<style>
+.bars{display:flex;flex-direction:column;gap:10px;margin-top:2px}
+.bar .bl{font-size:11.5px;font-weight:550;display:flex;justify-content:space-between;gap:10px;margin-bottom:4px}
+.bar .bv{font-variant-numeric:tabular-nums;font-weight:650;font-size:12px;color:#0f7a58;white-space:nowrap}
+.btrack{height:8px;background:#eef0f4;border-radius:99px;overflow:hidden}
+.btrack i{display:block;height:100%;background:#0f7a58;border-radius:99px;transition:width .4s ease-out}
+.bar.na .bv{color:#a1a1aa;font-weight:500}
+</style>
+        <section class="card">
+          <div class="ch"><h2>The brands with the most authoritative links get cited most</h2><span class="tag">62 brands</span></div>
+          <p class="cs">How closely each off-site signal tracks the number of ChatGPT answers citing a brand (1.0 = perfect match). Backlinks from news sites were the strongest single result among technology brands. Authority beat raw volume.<sup><a href="#s2">2</a></sup></p>
+          <div class="seg" role="group" aria-label="Industry"><button data-k="travel" aria-pressed="true">Travel</button><button data-k="tech" aria-pressed="false">Technology</button></div>
+          <div class="bars" id="bars"></div>
+          <p class="note">Spearman correlations, significant after correction, across travel, cinema, B2B SaaS and fintech, and technology brands. Seer Interactive, March 2026.<sup><a href="#s2">2</a></sup> Correlation is not proof of cause: bigger brands have more of everything.</p>
+        </section>
+
+<style>
+.tbl{width:100%;border-collapse:collapse;font-size:12px}
+.tbl th{text-align:left;font-size:11px;font-weight:600;color:#71717a;padding:0 10px 8px 0;border-bottom:1px solid #f0f0f2}
+.tbl td{padding:10px 10px 10px 0;border-bottom:1px solid #f4f4f5;vertical-align:top;color:#3f3f46}
+.tbl td:first-child{font-weight:600;color:#09090b;width:170px}
+.tbl td.n{font-weight:650;color:#0f7a58;font-variant-numeric:tabular-nums;white-space:nowrap;width:80px}
+.tbl tr:last-child td{border-bottom:0}
+@media(max-width:600px){.tbl thead{display:none}.tbl tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:10px 0;border-bottom:1px solid #f4f4f5}.tbl td{border:0;padding:2px 0}.tbl td:first-child{width:auto}.tbl td.n{grid-column:2;grid-row:1;text-align:right}.tbl td:last-child{grid-column:1/-1}}
+</style>
+        <section class="card">
+          <div class="ch"><h2>The same pattern, sector by sector</h2><span class="tag">7 studies</span></div>
+          <p class="cs">Different researchers, different AI engines, different industries. Each one finds that most of what AI cites sits on other people's sites.</p>
+          <table class="tbl">
+            <thead><tr><th>Sector</th><th>Figure</th><th>Finding</th></tr></thead>
+            <tbody>
+              <tr><td>Retail and consumer products</td><td class="n">2.8%</td><td>of 1,851 sources cited for purchase questions across 60 product categories were brand-owned pages (Google AI Mode, ChatGPT, Perplexity).<sup><a href="#s3">3</a></sup></td></tr>
+              <tr><td>B2B software, 7 verticals</td><td class="n">Minority</td><td>Brand-owned content was a small fraction of citations in every vertical studied: workforce, healthcare tech, fintech, marketing, DevOps and security, sales, productivity. 5.1M AI responses.<sup><a href="#s4">4</a></sup></td></tr>
+              <tr><td>Pharma and biotech</td><td class="n">59%</td><td>of citations came from earned media at the median, in a study of 11.8 billion citations across 29 industries and eight AI engines.<sup><a href="#s5">5</a></sup></td></tr>
+              <tr><td>Financial services</td><td class="n">Media-led</td><td>Media brands such as Forbes and Business Insider dominate citations, reflecting the weight AI puts on timely commentary.<sup><a href="#s6">6</a></sup></td></tr>
+              <tr><td>Travel and technology</td><td class="n">0.80</td><td>correlation between backlinks from high-authority sites and ChatGPT citations among travel brands; 0.73 for news-site backlinks among technology brands.<sup><a href="#s2">2</a></sup></td></tr>
+              <tr><td>~200 brands, mixed sectors</td><td class="n">80%</td><td>of citations lived on other people's websites across Google AI Mode, AI Overviews, Gemini and ChatGPT.<sup><a href="#s7">7</a></sup></td></tr>
+              <tr><td>All sectors combined</td><td class="n">84%</td><td>of 25M+ links cited by ChatGPT, Claude and Gemini came from earned and third-party sources.<sup><a href="#s8">8</a></sup></td></tr>
+            </tbody>
+          </table>
+          <p class="note">What changes by sector is which publishers matter. B2B sectors such as banking, enterprise software, insurance and pharma lean on journalism and institutional sources; consumer sectors lean more on reviews, creators and community.<sup><a href="#s9">9</a></sup> That's why we map yours before placing anything.</p>
+        </section>
+
+<style>
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mini div{background:#fafafa;border:1px solid #f0f0f2;border-radius:10px;padding:12px}
+.mini b{display:block;font-size:22px;font-weight:700;letter-spacing:-.03em;color:#09090b}
+.mini span{font-size:11.5px;color:#52525b;line-height:1.4;display:block;margin-top:4px}
+.obj{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.obj div{background:#fafafa;border:1px solid #f0f0f2;border-radius:10px;padding:12px 14px}
+.obj h3{font-size:12.5px;font-weight:650;margin-bottom:5px}.obj p{font-size:12px;color:#52525b}
+@media(max-width:720px){.mini,.obj{grid-template-columns:1fr}}
+</style>
+        <section class="card">
+          <div class="ch"><h2>Why it matters now: the shortlist is built in AI</h2></div>
+          <p class="cs">Buyers decide who to consider before they ever contact a supplier.</p>
+          <div class="mini">
+            <div><b>#1</b><span>AI chatbots are the source B2B software buyers say most influences their shortlist.<sup><a href="#s10">10</a></sup></span></div>
+            <div><b>56%</b><span>of B2B tech buyers use AI tools to decide which vendors make their shortlist.<sup><a href="#s11">11</a></sup></span></div>
+            <div><b>80%</b><span>of tech-sector B2B buyers use generative AI as much as search when researching vendors.<sup><a href="#s12">12</a></sup></span></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="ch"><h2>Two fair objections</h2></div>
+          <div class="obj" style="margin-top:8px">
+            <div><h3>"Isn't this just link building?"</h3><p>It's the same asset with a bigger job. The articles that name and link to you are the pages AI reads when it decides who to recommend. What counts now is relevant editorial placements on authoritative sites AI already cites in your sector, with your brand named in context. Authority beats volume.<sup><a href="#s2">2</a></sup></p></div>
+            <div><h3>"I read brand websites are AI's top source."</h3><p>Blended across every question, brand sites are the largest single source type.<sup><a href="#s13">13</a></sup> Those totals are dominated by branded and local questions, where AI checks your facts. On recommendation questions, the brand's own site is barely cited at all.<sup><a href="#s1">1</a></sup></p></div>
+          </div>
+        </section>
+
+<style>
+.src{margin:4px 0 0 18px;display:grid;gap:5px;font-size:11.5px;color:#71717a}
+.src a{color:#18181b;text-underline-offset:2px}
+</style>
+        <section class="card">
+          <div class="ch"><h2>Sources</h2></div>
+          <ol class="src">
+            <li id="s1"><a href="https://thehoth.com/blog/ai-cites-listicles/">The Hoth, Why AI cites listicles more than it cites you</a>, Sept 2026</li>
+            <li id="s2"><a href="https://seerinteractive.com/insights/what-if-the-best-geo-strategy-is-the-one-you-stopped-investing-in">Seer Interactive, What if the best GEO strategy is the one you stopped investing in?</a>, Mar 2026</li>
+            <li id="s3"><a href="https://www.searchenginejournal.com/ai-tools-recommend-brands-but-cite-other-sites-data-shows/587160/">Shero Commerce via Search Engine Journal, AI tools recommend brands but cite other sites</a>, 2026</li>
+            <li id="s4"><a href="https://foundationinc.co/lab/ai-citation-b2b-saas">Foundation x AirOps, AI citation patterns of B2B SaaS verticals</a>, May 2026</li>
+            <li id="s5"><a href="https://tryprofound.com/blog/where-do-ai-citations-come-from">Profound, Where do AI citations come from?</a>, July 2026</li>
+            <li id="s6"><a href="https://searchengineland.com/how-industries-are-adapting-to-answer-driven-search-463298">Search Engine Land, How industries are adapting to answer-driven search</a></li>
+            <li id="s7"><a href="https://www.buzzstream.com/blog/ai-mentions-vs-citations-study/">BuzzStream, How AI mentions and cites your brand</a>, June 2026</li>
+            <li id="s8"><a href="https://muckrack.com/blog/ai-citations-for-pr">Muck Rack, What Is AI Reading?</a>, May 2026, updated Oct 2026</li>
+            <li id="s9"><a href="https://www.thedrum.com/industry-insight/your-brand-s-ai-visibility-problem-isn-t-global-it-s-local-sectoral-and-specific">The Drum, Your brand's AI visibility problem is local, sectoral and specific</a>, 2026</li>
+            <li id="s10"><a href="https://learn.g2.com/g2-2026-ai-search-insight-report">G2, AI Search Insight Report</a>, 2026</li>
+            <li id="s11"><a href="https://www.marketingprofs.com/charts/2026/56526/where-ai-is-used-most-in-the-b2b-tech-buyers-journey">Informa TechTarget via MarketingProfs</a>, 2026</li>
+            <li id="s12"><a href="https://www.emarketer.com/content/ai-competes-with-search-b2b-buying-reshaping-vendor-discovery-funnel">Responsive via eMarketer</a>, 2026</li>
+            <li id="s13"><a href="https://www.warc.com/en/article/ai-cites-brand-websites-more-than-press-reddit-or-you-tube-029c7e9c6e4e4657b3a2a387ffa3c926">Profound via WARC, AI cites brand websites more than press, Reddit or YouTube</a>, Sept 2026</li>
+          </ol>
+          <p class="note">Figures come from independent published studies, each with its own method, sample and AI engines, so they show direction rather than one combined number. AI behaviour changes quickly; figures current as of December 2026.</p>
+        </section>
+      </div>
+
+<style>
+.panel{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:20px 18px 16px}
+.pl{font-size:11px;font-weight:600;color:#52525b;margin-bottom:2px}
+.big{font-size:44px;font-weight:700;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums;color:#0f7a58}
+.pm{color:#71717a;font-size:12.5px;margin-top:6px}
+.vs{margin-top:14px;padding-top:14px;border-top:1px solid #f4f4f5}
+.vl{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;margin-bottom:6px;color:#52525b}.vl b{color:#09090b;font-weight:650;font-variant-numeric:tabular-nums}
+.vtrack{height:10px;background:#ffede5;border-radius:99px;overflow:hidden;margin-bottom:12px}.vtrack i{display:block;height:100%;background:#0f7a58;border-radius:99px}
+.net{font-size:30px;font-weight:700;letter-spacing:-.04em;line-height:1;color:#09090b}
+.terms{margin-top:8px;display:inline-block;font-size:12px;font-weight:600;color:#0f7a58;background:#ecfdf5;border:1px solid #d1fae5;border-radius:999px;padding:3px 10px}
+.cta{display:flex;align-items:center;justify-content:center;min-height:40px;margin-top:14px;border-radius:8px;background:#073f30;color:#fff;font-weight:600;font-size:13px;text-decoration:none}
+.cta:hover{background:#0f7a58}.cta:focus-visible{outline:2px solid #0f7a58;outline-offset:2px}
+</style>
+      <aside class="side">
+        <div class="panel">
+          <div class="pl">AI citations that come from other people's sites</div>
+          <div class="big">84%</div>
+          <div class="pm">of 25M+ links cited by ChatGPT, Claude and Gemini<sup><a href="#s8">8</a></sup></div>
+          <div class="vs">
+            <div class="vl"><span>"Best" answers citing third parties</span><b>98.7%</b></div><div class="vtrack"><i style="width:98.7%"></i></div>
+            <div class="vl"><span>Purchase-question sources not brand-owned</span><b>97.2%</b></div><div class="vtrack"><i style="width:97.2%"></i></div>
+            <div class="vl"><span>Citations on other people's websites</span><b>80%</b></div><div class="vtrack"><i style="width:80%"></i></div>
+            <div class="vl"><span>Pharma and biotech, earned media</span><b>59%</b></div><div class="vtrack"><i style="width:59%"></i></div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="pl">The growthvibe publisher network</div>
+          <div class="net">100,000+</div>
+          <div class="pm">publishers, news sites, journalists and blogs, across every major market</div>
+          <span class="terms">Growing daily</span>
+          <p class="pm" style="margin-top:12px">Our Competitor Footprint shows which publications are cited for your competitors and not for you. Most of them we can place you on straight away.</p>
+          <a class="cta" href="https://www.growthvibe.com">See where your competitors are cited</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+const brands=[
+  {l:'Eyewear',s:'Warby Parker',best:100,brand:41.2},
+  {l:'Sneakers and streetwear',s:'KICKS CREW',best:100,brand:38.5},
+  {l:'Food delivery',s:'ButcherBox',best:100,brand:20.2},
+  {l:'B2B software',s:'Calendly',best:90.7,brand:14.7}
+];
+const qlab={best:'Recommendation questions, e.g. "best place to buy glasses online"',brand:'Brand-name questions, e.g. "what does Calendly do?"'};
+const heat=document.getElementById('heat');
+function drawHeat(q){
+  heat.innerHTML=brands.map(b=>{const v=b[q],n=Math.round(v/10);
+    const cells=Array.from({length:10},(_,i)=>'<i class="h'+(i<n?(n===10?' on full':' on'):'')+'"></i>').join('');
+    return '<div class="hrow"><span class="hl">'+b.l+'<small>'+b.s+'</small></span><div class="hcells">'+cells+'</div><span class="hv">'+(v%1?v.toFixed(1):v)+'%</span></div>'}).join('');
+  document.getElementById('qlab').textContent=qlab[q];
+  document.querySelectorAll('[data-q]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.q===q));
+}
+document.querySelectorAll('[data-q]').forEach(x=>x.addEventListener('click',()=>drawHeat(x.dataset.q)));
+drawHeat('best');
+
+const sig=[
+  {l:'Domain authority',travel:.894,tech:.607},
+  {l:'Backlinks from news sites',travel:null,tech:.730},
+  {l:'Referring domains (sites linking to you)',travel:.851,tech:.519},
+  {l:'Total backlinks',travel:.845,tech:.529},
+  {l:'Mentions in "best of" articles',travel:.821,tech:.555},
+  {l:'Backlinks from high-authority sites (DA 60+)',travel:.802,tech:.590}
+];
+const bars=document.getElementById('bars');
+function drawBars(k){
+  bars.innerHTML=sig.map(d=>{const v=d[k];return '<div class="bar'+(v==null?' na':'')+'"><div class="bl"><span>'+d.l+'</span><span class="bv">'+(v==null?'not reported':v.toFixed(2))+'</span></div><div class="btrack"><i style="width:'+(v==null?0:v*100)+'%"></i></div></div>'}).join('');
+  document.querySelectorAll('[data-k]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k));
+}
+document.querySelectorAll('[data-k]').forEach(x=>x.addEventListener('click',()=>drawBars(x.dataset.k)));
+drawBars('travel');
+}
+</script>
+</body>
+</html>
